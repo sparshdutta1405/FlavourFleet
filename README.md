@@ -16,7 +16,3 @@ Flavour Fleet is a full-stack web app for discovering and managing restaurants. 
 - **Backend:** Java, Spring Boot, Spring Data JPA
 - **Database:** MySQL
 - **Deployment:** Vercel (frontend), Render with Docker (backend)
-
-## Live demo
-
-https://flavour-fleet-gamma.vercel.app
