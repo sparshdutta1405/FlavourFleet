@@ -37,4 +37,6 @@ backend/target/
 .DS_Store
 Thumbs.db
 
-backend/src/main/resources/application.properties
+
+# Local copy of the JDK
+frontend/src/oracleJdk-27/

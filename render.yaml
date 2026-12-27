@@ -1,0 +1,19 @@
+# Render Blueprint: deploys the Spring Boot backend from backend/Dockerfile.
+# Render dashboard -> New -> Blueprint -> pick this repo. Fill in the DB_* and ALLOWED_ORIGINS values when prompted.
+services:
+  - type: web
+    name: flavourfleet-backend
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /restaurant
+    envVars:
+      - key: DB_URL
+        sync: false   # e.g. jdbc:mysql://HOST:PORT/defaultdb?sslMode=REQUIRED
+      - key: DB_USERNAME
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: ALLOWED_ORIGINS
+        value: https://*.vercel.app,http://localhost:*

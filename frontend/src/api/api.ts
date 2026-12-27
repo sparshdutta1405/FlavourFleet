@@ -11,7 +11,8 @@ import type {
 } from '../types';
 
 const API = axios.create({
-  baseURL: '/api',
+  // In production (Vercel) VITE_API_URL points at the deployed backend; locally the Vite proxy serves /api.
+  baseURL: import.meta.env.VITE_API_URL || '/api',
   headers: {
     'Content-Type': 'application/json',
   },
